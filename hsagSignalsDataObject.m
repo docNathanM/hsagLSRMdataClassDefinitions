@@ -36,6 +36,7 @@ classdef hsagSignalsDataObject < dynamicprops & handle & matlab.mixin.CustomElem
                 rawData (:,:) double %: typically empty if all isFiltered is false
                    data (:,:) double %: reduced data in outputUnits
             outputUnits (1,:) cell   %: {1×16 cell}
+                specEst (1,1) hsagSpecEstDataObject
     end
     properties (Dependent)
                time_sec (1,:) double
