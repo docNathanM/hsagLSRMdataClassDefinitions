@@ -141,7 +141,7 @@ classdef hsagLSRMdataPackageObject < dynamicprops & handle & matlab.mixin.Custom
         
                 ph(n) = plot(ah, pltT, pltP(:,n));
                 ph(n).Color = (n)/size(pltP,2) .* 0.8 * [1 1 0] + [0 0 1];
-                ph(n).LineWidth = 2.0 - (n-1) * 0.25;
+                ph(n).LineWidth = 2.0 - (n-1) * (1/size(pltP,2));
         
             end
             ph(1).Color = 'k';
